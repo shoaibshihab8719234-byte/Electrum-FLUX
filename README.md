@@ -30,5 +30,5 @@ The Network dialog displays the active peer and supports manually setting the ho
 
 ## Source and build
 
-Use Python 3.13 x64, a local `.venv`, the versions in `requirements-win64.lock`, MinGW-w64 GCC and NSIS. Run `build-windows.ps1` in PowerShell. The build runs the unit tests and writes the executables to the versioned directory under `dist`. Dependency sources and license notices are included in [DEPENDENCIES.md](DEPENDENCIES.md) and [licenses](licenses).
+Use Python 3.13 x64, a local `.venv`, the versions in `requirements-win64.lock`, MinGW-w64 GCC and NSIS. Run `build-windows.ps1` in PowerShell. The build runs the unit tests and writes the executables to the versioned directory under `dist`. Dependency sources and license notices are included in [DEPENDENCIES.md](DEPENDENCIES.md) and [licenses](licenses). 
 
